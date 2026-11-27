@@ -14,114 +14,136 @@
 <link rel="icon" href="./assets/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="./css/styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site-header">
-  <div class="nav-pill">
-    <a class="brand" href="./"><img src="./assets/img/logo.png" alt="Carrot IBC" width="150" height="54"></a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
-    <nav aria-label="Main"><ul><li><a href="./" class="active">Home</a></li><li><a href="./#capabilities">Capabilities</a></li><li><a href="./work/">Case Studies</a></li><li><a href="./newsletter/">Harvest</a></li><li><a href="./marketingbuiltforb2bbusinesses/">B2B</a></li><li><a href="mailto:andresmorales@carrotibc.com">Contact</a></li></ul></nav>
+  <div class="bar">
+    <a class="brand" href="./"><img src="./assets/img/logo.png" alt="Carrot IBC" width="112" height="40"></a>
+    <nav id="menu" aria-label="Main"><ul><li><a href="./" aria-current=page>Home</a></li><li><a href="./#capabilities">Capabilities</a></li><li><a href="./work/">Case Studies</a></li><li><a href="./newsletter/">Harvest</a></li><li><a href="./marketingbuiltforb2bbusinesses/">B2B</a></li><li><a href="mailto:andresmorales@carrotibc.com">Contact</a></li></ul></nav>
+    <a class="btn btn-carrot btn-sm bar-cta" href="mailto:andresmorales@carrotibc.com">Book a call</a>
+    <button class="nav-toggle" aria-controls="menu" aria-expanded="false"><span class="sr-only">Menu</span><span></span><span></span></button>
   </div>
 </header>
 <main id="main">
 
 <section class="hero container">
-  <h1><span class="accent">Design-Led.</span><br>Integrated Marketing Agency.</h1>
-  <div class="stats">
-    <div class="stat stat-outline">
-      <div class="stat-avatars"><img src="./assets/img/stat-clients-1.png" alt=""><img src="./assets/img/stat-clients-2.png" alt=""><img src="./assets/img/stat-clients-3.png" alt=""></div>
-      <div><strong>100+</strong><span>Projects Delivered</span></div>
-    </div>
-    <div class="stat stat-fill"><strong>25+</strong><span>Brands Supported</span></div>
-    <div class="stat stat-outline stat-team">
-      <span>International Team</span>
-      <div class="flags"><img src="./assets/img/flag-1.png" alt="United States"><img src="./assets/img/flag-2.png" alt="Mexico"><img src="./assets/img/flag-3.png" alt="Spain"></div>
-    </div>
+  <h1 class="hero-big">Design-led<span class="sr-only"> integrated marketing agency</span></h1>
+  <p class="hero-sub">Integrated marketing agency for B2B brands.</p>
+  <div class="stack" data-stack aria-label="Recent work, click to shuffle"><figure class="stack-card"><img src="./assets/img/case-aduanapp.png" alt="Aduanapp work by Carrot IBC"><figcaption><span>Aduanapp</span><span>Go-to-market</span></figcaption></figure><figure class="stack-card"><img src="./assets/img/gallery-09.png" alt="Beacon Logistics work by Carrot IBC"><figcaption><span>Beacon Logistics</span><span>Website + rebrand</span></figcaption></figure><figure class="stack-card"><img src="./assets/img/case-lyrbausa.png" alt="Lyrba USA work by Carrot IBC"><figcaption><span>Lyrba USA</span><span>Content</span></figcaption></figure></div>
+  <div class="hero-meta">
+    <p>Carrot IBC helps ambitious brands become easier to understand, easier to remember, and easier to choose.</p>
+    <p>Based in Spring, Texas, with a team in Austin, Querétaro and Madrid. Hablamos español.</p>
+    <div class="hero-actions"><a class="btn btn-carrot" href="mailto:andresmorales@carrotibc.com">Book a call</a><a class="link" href="./work/">See case studies</a></div>
   </div>
-  <p class="ticker">Integrated Brand Communications · Website · Brand &amp; Design · Content &amp; Creative · Retention Marketing · Paid Media · Growth</p>
-  <div class="btn-row"><a class="btn btn-primary" href="mailto:andresmorales@carrotibc.com">Book a Call</a><a class="btn btn-outline" href="./work/">See Case Studies</a></div>
 </section>
 
-<section class="gallery-wrap" aria-label="Selected work"><div class="gallery"><img src="./assets/img/gallery-01.png" alt="Carrot IBC client work" loading="lazy"><img src="./assets/img/gallery-02.png" alt="Carrot IBC client work" loading="lazy"><img src="./assets/img/gallery-03.png" alt="Carrot IBC client work" loading="lazy"><img src="./assets/img/gallery-04.png" alt="Carrot IBC client work" loading="lazy"><img src="./assets/img/gallery-05.png" alt="Carrot IBC client work" loading="lazy"><img src="./assets/img/gallery-06.png" alt="Carrot IBC client work" loading="lazy"><img src="./assets/img/gallery-07.png" alt="Carrot IBC client work" loading="lazy"><img src="./assets/img/gallery-08.png" alt="Carrot IBC client work" loading="lazy"><img src="./assets/img/gallery-09.png" alt="Carrot IBC client work" loading="lazy"><img src="./assets/img/gallery-10.png" alt="Carrot IBC client work" loading="lazy"><img src="./assets/img/gallery-11.png" alt="Carrot IBC client work" loading="lazy"></div></section>
-
-<section class="section container intro reveal">
-  <p class="lead">Carrot IBC helps ambitious brands become easier to understand, easier to remember, and easier to choose.</p>
-  <p>Our main location is in Spring, Texas, with presence in Austin, Texas // Querétaro, Mexico // Madrid, Spain.<br><strong>Bilingual team — Hablamos español.</strong></p>
+<section class="section container">
+  <div class="sec-head"><p>100+ projects delivered for 25+ brands.</p><p>Logistics, manufacturing, technology and industrial companies.</p><span class="sec-num">(01)</span></div>
+  <p class="statement"><span>We help B2B companies become</span> easier to understand, easier to remember and easier to choose. <span>Strategy, brand, websites, content and media, run by one integrated team instead of five vendors.</span></p>
 </section>
 
-<section class="section engine reveal">
-  <div class="container engine-grid">
-    <h2>We Build<br><span class="accent">Brand Engines.</span></h2>
+<section class="section container" id="capabilities">
+  <div class="sec-head"><p>Everything a B2B brand needs to be chosen, under one roof.</p><p>Explore the services that shape every project.</p><span class="sec-num">(02)</span></div>
+  <ul class="svc-list"><li><button class="svc" type="button" data-img="./assets/img/gallery-07.png"><span class="svc-name">Website Studio</span><span class="svc-desc">Strategy, structure, copy, design and development for a site that makes the business clear.</span></button></li><li><button class="svc" type="button" data-img="./assets/img/gallery-01.png"><span class="svc-name">Brand & Design</span><span class="svc-desc">Positioning, messaging and visual identity, so customers quickly see what makes you different.</span></button></li><li><button class="svc" type="button" data-img="./assets/img/gallery-06.png"><span class="svc-name">Content & Creative</span><span class="svc-desc">Strategic, well-designed content that keeps the brand relevant on LinkedIn and beyond.</span></button></li><li><button class="svc" type="button" data-img="./assets/img/case-aduanapp.png"><span class="svc-name">Paid Media</span><span class="svc-desc">Campaigns planned, launched and optimized to reach the right audience.</span></button></li><li><button class="svc" type="button" data-img="./assets/img/gallery-11.png"><span class="svc-name">Retention Marketing</span><span class="svc-desc">Newsletters and nurture that keep prospects and past clients engaged.</span></button></li><li><button class="svc" type="button" data-img="./assets/img/service-brand.png"><span class="svc-name">Growth Strategy</span><span class="svc-desc">Go-to-market plans that connect brand, channels and sales.</span></button></li></ul>
+  <img class="svc-float" alt="" aria-hidden="true">
+</section>
+
+<section class="section container clients">
+  <div class="sec-head"><p></p><p>Selected client collaborations</p><span class="sec-num">(03)</span></div>
+  <div class="cl-grid">
+    <div class="cl-media"><img class="cl-img" src="./assets/img/gallery-09.png" alt=""><p class="cl-what">Website + rebrand</p><a class="cl-link link" href="./work/beaconlogistics/">Read the case study</a></div>
+    <p class="cl-names"><button type="button" class="cl is-on" data-img="./assets/img/gallery-09.png" data-what="Website + rebrand" data-href="./work/beaconlogistics/">Beacon Logistics</button> <span class='slash'>/</span> <button type="button" class="cl" data-img="./assets/img/case-lyrbausa.png" data-what="Branding + LinkedIn content" data-href="./work/lyrbausa/">Lyrba USA</button> <span class='slash'>/</span> <button type="button" class="cl" data-img="./assets/img/gallery-01.png" data-what="Brand identity" data-href="./work/disuco/">DISUCO</button> <span class='slash'>/</span> <button type="button" class="cl" data-img="./assets/img/gallery-04.png" data-what="Branding + Global Pulse newsletter" data-href="./work/conekta/">Conekta</button> <span class='slash'>/</span> <button type="button" class="cl" data-img="./assets/img/gallery-02.png" data-what="Brand + go-to-market" data-href="./work/aduanapp/">Aduanapp</button> <span class='slash'>/</span> <button type="button" class="cl" data-img="./assets/img/gallery-03.png" data-what="Social content" data-href="">TexPipe</button> <span class='slash'>/</span> <button type="button" class="cl" data-img="./assets/img/gallery-07.png" data-what="Website launch" data-href="">Cubic Cowork</button> <span class='slash'>/</span> <button type="button" class="cl" data-img="./assets/img/gallery-10.png" data-what="Content" data-href="">Fueling Performance</button></p>
+  </div>
+</section>
+
+<section class="section container engine">
+  <div class="sec-head"><p>What a brand engine does for you.</p><p></p><span class="sec-num">(04)</span></div>
+  <div class="engine-top">
+    <h2 class="h-xl">We build brand engines.</h2>
     <div>
-      <p class="eyebrow">A brand engine helps you:</p>
-      <ul class="checks">
+      <p>A brand engine is the system behind your marketing. It helps you:</p>
+      <ul class="ticks">
         <li>Differentiate your brand</li>
         <li>Elevate the look and feel</li>
-        <li>Create stronger websites, content &amp; campaigns</li>
+        <li>Create stronger websites, content and campaigns</li>
         <li>Make the business easier to understand, remember and choose</li>
       </ul>
-      <p><strong>The result:</strong> A clearer brand, stronger marketing, and more opportunities to grow.</p>
+    </div>
+  </div>
+  <div class="bento">
+    <img class="b-a" src="./assets/img/gallery-09.png" alt="Beacon Logistics website" loading="lazy">
+    <img class="b-b" src="./assets/img/gallery-05.png" alt="Lyrba USA social content" loading="lazy">
+    <div class="b-c"><p>The result: a clearer brand, stronger marketing, and more opportunities to grow.</p></div>
+    <img class="b-d" src="./assets/img/gallery-04.png" alt="Conekta brand" loading="lazy">
+    <img class="b-e" src="./assets/img/gallery-02.png" alt="Aduanapp campaign" loading="lazy">
+  </div>
+  <div class="engine-bottom">
+    <div>
+      <h3 class="h-md">How we can help</h3>
+      <ul class="helps"><li><h3>Design a great website</h3><p>A beautifully crafted site that makes your business clear, credible and memorable.</p></li><li><h3>Clarify your brand</h3><p>Positioning, messaging and visual direction so customers quickly understand what makes you different.</p></li><li><h3>Create compelling content</h3><p>Strategic, well-designed content that keeps your brand relevant.</p></li><li><h3>Manage paid campaigns</h3><p>Paid media planned, launched and optimized to reach the right audience and capture more opportunity.</p></li></ul>
+    </div>
+    <dl class="facts">
+      <div><dt>100+</dt><dd>Projects delivered</dd></div>
+      <div><dt>25+</dt><dd>Brands supported</dd></div>
+      <div><dt>4</dt><dd>Cities: Spring, Austin, Querétaro, Madrid</dd></div>
+      <div><dt>2</dt><dd>Languages, English and Spanish</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="section container">
+  <div class="process">
+    <div class="sec-head"><p>How every project runs, from first call to launch.</p><p></p><span class="sec-num">(05)</span></div>
+    <div class="process-grid">
+      <h2 class="h-xl">Three steps. One team.</h2>
+      <div class="p-stack" data-process><article class="p-card" data-i="0"><button type="button" class="p-tab"><span>01</span>Audit & research</button><div class="p-body"><p>We look at your brand, website and market the way a buyer would: what you do, why they should trust you, and what happens next.</p><p class="p-out">A clear picture of what’s working and what’s breaking.</p></div></article><article class="p-card" data-i="1"><button type="button" class="p-tab"><span>02</span>Planning</button><div class="p-body"><p>Positioning, messaging, site structure and a plan for every channel, agreed before anything gets designed.</p><p class="p-out">One direction the whole team can follow.</p></div></article><article class="p-card" data-i="2"><button type="button" class="p-tab"><span>03</span>Execution</button><div class="p-body"><p>Design, copy, development, content and campaigns, built and launched by one integrated team.</p><p class="p-out">Work delivered on time and ready to go live.</p></div></article></div>
     </div>
   </div>
 </section>
 
-<section class="section clients reveal" aria-label="Our clients">
-  <p class="eyebrow center">Our clients</p>
-  <div class="marquee"><div class="marquee-track"><img src="./assets/img/client-01.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-02.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-03.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-04.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-05.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-06.jpg" alt="Client logo" loading="lazy"><img src="./assets/img/client-07.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-08.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-09.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-01.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-02.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-03.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-04.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-05.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-06.jpg" alt="Client logo" loading="lazy"><img src="./assets/img/client-07.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-08.png" alt="Client logo" loading="lazy"><img src="./assets/img/client-09.png" alt="Client logo" loading="lazy"></div></div>
+<section class="section container">
+  <div class="sec-head"><p>Recent work for logistics, manufacturing and technology brands.</p><p></p><span class="sec-num">(06)</span></div>
+  <ul class="work-list"><li><a class="wr" href="./work/beaconlogistics/" data-img="./assets/img/case-beaconlogistics.png"><span class="wr-name">Beacon Logistics</span><span class="wr-what">Modernizing a Logistics company’s Website + Branding</span><img class="wr-thumb" src="./assets/img/case-beaconlogistics.png" alt="" loading="lazy"></a></li><li><a class="wr" href="./work/lyrbausa/" data-img="./assets/img/case-lyrbausa.png"><span class="wr-name">Lyrba USA</span><span class="wr-what">Building a Manufacturer’s Website + Social Media + Branding</span><img class="wr-thumb" src="./assets/img/case-lyrbausa.png" alt="" loading="lazy"></a></li><li><a class="wr" href="./work/disuco/" data-img="./assets/img/case-disuco.png"><span class="wr-name">DISUCO</span><span class="wr-what">Building a Brand for a Supply Chain company</span><img class="wr-thumb" src="./assets/img/case-disuco.png" alt="" loading="lazy"></a></li><li><a class="wr" href="./work/conekta/" data-img="./assets/img/case-conekta.png"><span class="wr-name">Conekta</span><span class="wr-what">Building a Thought Leadership platform for a Commodities company</span><img class="wr-thumb" src="./assets/img/case-conekta.png" alt="" loading="lazy"></a></li><li><a class="wr" href="./work/aduanapp/" data-img="./assets/img/case-aduanapp.png"><span class="wr-name">Aduanapp</span><span class="wr-what">Building a Go-to-Market foundation for a Customs Technology company</span><img class="wr-thumb" src="./assets/img/case-aduanapp.png" alt="" loading="lazy"></a></li></ul>
+  <img class="wr-float" alt="" aria-hidden="true">
+  <a class="link more" href="./work/">All case studies</a>
 </section>
-
-<section class="section container reveal" id="capabilities">
-  <h2 class="section-title">How we can help:</h2>
-  <div class="help-grid"><article class="help-card"><span class="help-num">01</span><h3>Design a Great Website</h3><p>Create a beautifully crafted website that makes your business clear, credible, and memorable.</p></article><article class="help-card"><span class="help-num">02</span><h3>Clarify Your Brand</h3><p>Define your positioning, messaging, and visual direction so customers quickly understand what makes you different.</p></article><article class="help-card"><span class="help-num">03</span><h3>Create Compelling Content</h3><p>Develop strategic, well-designed content that keeps your brand relevant.</p></article><article class="help-card"><span class="help-num">04</span><h3>Manage Paid Campaigns</h3><p>Plan, launch, and optimize paid media campaigns to help you reach the right audience and capture more opportunity.</p></article></div>
-  <div class="btn-row center"><a class="btn btn-outline" href="./work/">See Our Work</a></div>
-</section>
-
-<section class="section container reveal">
-  <h2 class="section-title">Our Services</h2>
-  <div class="services"><article class="service"><img src="./assets/img/service-website.png" alt="" loading="lazy"><h3>Website Studio</h3></article><article class="service"><img src="./assets/img/service-brand.png" alt="" loading="lazy"><h3>Brand & Design Studio</h3></article><article class="service"><img src="./assets/img/service-paid.png" alt="" loading="lazy"><h3>Paid Media Lab</h3></article><article class="service"><img src="./assets/img/service-content.png" alt="" loading="lazy"><h3>Creative & Content</h3></article><article class="service"><img src="./assets/img/service-retention.png" alt="" loading="lazy"><h3>Retention Marketing</h3></article><article class="service"><img src="./assets/img/service-growth.png" alt="" loading="lazy"><h3>Growth Strategy</h3></article></div>
-</section>
-<section class="section reveal">
-  <div class="container narrow">
-    <h2 class="section-title">Frequently asked questions</h2>
-    <div class="faq"><details class="faq-item"><summary><span class="faq-num">01</span>What makes Carrot different from other agencies?<span class="faq-icon" aria-hidden="true"></span></summary><p>Carrot combines strategy, branding, design, content, websites, paid media, and growth into one integrated team. Instead of managing multiple vendors, you work with a partner that connects every part of your marketing to help your business become easier to understand, easier to remember, and easier to choose.</p></details><details class="faq-item"><summary><span class="faq-num">02</span>Do you design and build websites?<span class="faq-icon" aria-hidden="true"></span></summary><p>Yes. Websites are one of our core services. We handle strategy, structure, messaging, design, and development to create a site that looks great and makes your business easier to understand.</p></details><details class="faq-item"><summary><span class="faq-num">03</span>How much does it cost to work with Carrot?<span class="faq-icon" aria-hidden="true"></span></summary><p>Pricing depends on the scope of the project or ongoing support you need. We offer both fixed project fees and monthly plans, with options designed for growing businesses.</p></details><details class="faq-item"><summary><span class="faq-num">04</span>Do you offer project-based and monthly plans?<span class="faq-icon" aria-hidden="true"></span></summary><p>Yes. You can hire us for a specific project, such as a website or rebrand, or work with us on an ongoing monthly basis for content, media, strategy, and creative support.</p></details><details class="faq-item"><summary><span class="faq-num">05</span>What types of businesses do you work with?<span class="faq-icon" aria-hidden="true"></span></summary><p>Our main experience is with B2B companies, particularly in professional services, logistics, manufacturing, technology, and industrial sectors. However, we also work with consumer-facing brands.</p></details><details class="faq-item"><summary><span class="faq-num">06</span>How long does a typical project take?<span class="faq-icon" aria-hidden="true"></span></summary><p>Timelines depend on the scope. Most website and branding projects take between four and ten weeks, while smaller creative projects can often move faster.</p></details><details class="faq-item"><summary><span class="faq-num">07</span>Can you help if we already have a brand?<span class="faq-icon" aria-hidden="true"></span></summary><p>Absolutely. Some clients come to us for a complete rebrand, while others simply need to improve their website, refresh their visual identity, create better content, or strengthen their marketing. We build on what already works and improve what doesn't.</p></details><details class="faq-item"><summary><span class="faq-num">08</span>Do you only work with companies in Texas?<span class="faq-icon" aria-hidden="true"></span></summary><p>No matter where your business is based, we're here to help. We work with companies across the United States, Mexico, and internationally, making collaboration easy no matter where you are.</p></details></div>
+<section class="section container faq-wrap">
+  <div class="sec-head"><p>Questions we hear before most projects start.</p><p></p><span class="sec-num">(07)</span></div>
+  <div class="faq-grid">
+    <h2 class="h-lg">Frequently asked questions</h2>
+    <div class="faq"><details class="faq-item"><summary>What makes Carrot different from other agencies?<span class="faq-icon" aria-hidden="true"></span></summary><p>Carrot combines strategy, branding, design, content, websites, paid media, and growth into one integrated team. Instead of managing multiple vendors, you work with a partner that connects every part of your marketing to help your business become easier to understand, easier to remember, and easier to choose.</p></details><details class="faq-item"><summary>Do you design and build websites?<span class="faq-icon" aria-hidden="true"></span></summary><p>Yes. Websites are one of our core services. We handle strategy, structure, messaging, design, and development to create a site that looks great and makes your business easier to understand.</p></details><details class="faq-item"><summary>How much does it cost to work with Carrot?<span class="faq-icon" aria-hidden="true"></span></summary><p>Pricing depends on the scope of the project or ongoing support you need. We offer both fixed project fees and monthly plans, with options designed for growing businesses.</p></details><details class="faq-item"><summary>Do you offer project-based and monthly plans?<span class="faq-icon" aria-hidden="true"></span></summary><p>Yes. You can hire us for a specific project, such as a website or rebrand, or work with us on an ongoing monthly basis for content, media, strategy, and creative support.</p></details><details class="faq-item"><summary>What types of businesses do you work with?<span class="faq-icon" aria-hidden="true"></span></summary><p>Our main experience is with B2B companies, particularly in professional services, logistics, manufacturing, technology, and industrial sectors. However, we also work with consumer-facing brands.</p></details><details class="faq-item"><summary>How long does a typical project take?<span class="faq-icon" aria-hidden="true"></span></summary><p>Timelines depend on the scope. Most website and branding projects take between four and ten weeks, while smaller creative projects can often move faster.</p></details><details class="faq-item"><summary>Can you help if we already have a brand?<span class="faq-icon" aria-hidden="true"></span></summary><p>Absolutely. Some clients come to us for a complete rebrand, while others simply need to improve their website, refresh their visual identity, create better content, or strengthen their marketing. We build on what already works and improve what doesn't.</p></details><details class="faq-item"><summary>Do you only work with companies in Texas?<span class="faq-icon" aria-hidden="true"></span></summary><p>No matter where your business is based, we're here to help. We work with companies across the United States, Mexico, and internationally, making collaboration easy no matter where you are.</p></details></div>
   </div>
 </section>
-<section class="cta-band reveal">
-  <div class="container cta-inner">
-    <div><h2>Not sure where to start?</h2><p>Most teams come to us with unclear messaging, underperforming websites, or demand gen that isn’t converting.</p><p>We’ll help you identify where the engine is breaking — and what to fix first.</p></div>
-    <div class="btn-row"><a class="btn btn-light" href="mailto:andresmorales@carrotibc.com">Let's Talk</a><a class="btn btn-ghost-light" href="./work/">See Work</a></div>
+<section class="talk">
+  <div class="container">
+    <div class="sec-head"><p>Not sure where to start?</p><p>Most teams come to us with unclear messaging, underperforming websites, or demand gen that isn’t converting. We’ll help you find where the engine is breaking, and what to fix first.</p></div>
+    <a class="talk-link" href="mailto:andresmorales@carrotibc.com">Let’s talk</a>
+    <div class="talk-foot"><a href="mailto:andresmorales@carrotibc.com">andresmorales@carrotibc.com</a><a class="btn btn-carrot" href="mailto:andresmorales@carrotibc.com">Book a call</a></div>
   </div>
 </section>
 </main>
 <footer class="site-footer">
   <div class="container footer-grid">
     <div>
-      <img src="./assets/img/logo.png" alt="Carrot IBC" width="140" height="50" class="footer-logo">
-      <p>Design-led integrated marketing agency.<br>Spring, Texas · Austin, Texas · Querétaro, Mexico · Madrid, Spain</p>
+      <img src="./assets/img/logo.png" alt="Carrot IBC" width="112" height="40" class="footer-logo">
+      <p>Design-led integrated marketing agency.<br>Spring, Texas / Austin / Querétaro / Madrid</p>
     </div>
-    <div>
-      <h4>Explore</h4>
-      <ul>
-        <li><a href="./">Home</a></li>
-        <li><a href="./work/">Case Studies</a></li>
-        <li><a href="./newsletter/">Harvest Newsletter</a></li>
-        <li><a href="./marketingbuiltforb2bbusinesses/">B2B Marketing</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contact</h4>
-      <ul>
-        <li><a href="mailto:andresmorales@carrotibc.com">andresmorales@carrotibc.com</a></li>
-        <li><a href="https://www.linkedin.com/company/carrot-ibc" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://www.instagram.com/carrotibc" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://www.facebook.com/carrotibc" target="_blank" rel="noopener">Facebook</a></li>
-      </ul>
-    </div>
+    <ul>
+      <li><a href="./work/">Case studies</a></li>
+      <li><a href="./newsletter/">Harvest newsletter</a></li>
+      <li><a href="./marketingbuiltforb2bbusinesses/">B2B marketing</a></li>
+    </ul>
+    <ul>
+      <li><a href="mailto:andresmorales@carrotibc.com">andresmorales@carrotibc.com</a></li>
+      <li><a href="https://www.linkedin.com/company/carrot-ibc" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.instagram.com/carrotibc" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.facebook.com/carrotibc" target="_blank" rel="noopener">Facebook</a></li>
+    </ul>
   </div>
-  <div class="container footer-bottom">© <span data-year></span> Carrot IBC. All rights reserved.</div>
+  <div class="container footer-bottom"><span>© <span data-year></span> Carrot IBC</span><span>Hablamos español.</span></div>
 </footer>
 <script src="./js/main.js" defer></script>
 </body>

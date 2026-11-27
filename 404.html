@@ -14,16 +14,17 @@
 <link rel="icon" href="/assets/img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site-header">
-  <div class="nav-pill">
-    <a class="brand" href="/"><img src="/assets/img/logo.png" alt="Carrot IBC" width="150" height="54"></a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
-    <nav aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/#capabilities">Capabilities</a></li><li><a href="/work/">Case Studies</a></li><li><a href="/newsletter/">Harvest</a></li><li><a href="/marketingbuiltforb2bbusinesses/">B2B</a></li><li><a href="mailto:andresmorales@carrotibc.com">Contact</a></li></ul></nav>
+  <div class="bar">
+    <a class="brand" href="/"><img src="/assets/img/logo.png" alt="Carrot IBC" width="112" height="40"></a>
+    <nav id="menu" aria-label="Main"><ul><li><a href="/">Home</a></li><li><a href="/#capabilities">Capabilities</a></li><li><a href="/work/">Case Studies</a></li><li><a href="/newsletter/">Harvest</a></li><li><a href="/marketingbuiltforb2bbusinesses/">B2B</a></li><li><a href="mailto:andresmorales@carrotibc.com">Contact</a></li></ul></nav>
+    <a class="btn btn-carrot btn-sm bar-cta" href="mailto:andresmorales@carrotibc.com">Book a call</a>
+    <button class="nav-toggle" aria-controls="menu" aria-expanded="false"><span class="sr-only">Menu</span><span></span><span></span></button>
   </div>
 </header>
 <main id="main">
@@ -31,29 +32,22 @@
 <footer class="site-footer">
   <div class="container footer-grid">
     <div>
-      <img src="/assets/img/logo.png" alt="Carrot IBC" width="140" height="50" class="footer-logo">
-      <p>Design-led integrated marketing agency.<br>Spring, Texas · Austin, Texas · Querétaro, Mexico · Madrid, Spain</p>
+      <img src="/assets/img/logo.png" alt="Carrot IBC" width="112" height="40" class="footer-logo">
+      <p>Design-led integrated marketing agency.<br>Spring, Texas / Austin / Querétaro / Madrid</p>
     </div>
-    <div>
-      <h4>Explore</h4>
-      <ul>
-        <li><a href="/">Home</a></li>
-        <li><a href="/work/">Case Studies</a></li>
-        <li><a href="/newsletter/">Harvest Newsletter</a></li>
-        <li><a href="/marketingbuiltforb2bbusinesses/">B2B Marketing</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contact</h4>
-      <ul>
-        <li><a href="mailto:andresmorales@carrotibc.com">andresmorales@carrotibc.com</a></li>
-        <li><a href="https://www.linkedin.com/company/carrot-ibc" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://www.instagram.com/carrotibc" target="_blank" rel="noopener">Instagram</a></li>
-        <li><a href="https://www.facebook.com/carrotibc" target="_blank" rel="noopener">Facebook</a></li>
-      </ul>
-    </div>
+    <ul>
+      <li><a href="/work/">Case studies</a></li>
+      <li><a href="/newsletter/">Harvest newsletter</a></li>
+      <li><a href="/marketingbuiltforb2bbusinesses/">B2B marketing</a></li>
+    </ul>
+    <ul>
+      <li><a href="mailto:andresmorales@carrotibc.com">andresmorales@carrotibc.com</a></li>
+      <li><a href="https://www.linkedin.com/company/carrot-ibc" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://www.instagram.com/carrotibc" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.facebook.com/carrotibc" target="_blank" rel="noopener">Facebook</a></li>
+    </ul>
   </div>
-  <div class="container footer-bottom">© <span data-year></span> Carrot IBC. All rights reserved.</div>
+  <div class="container footer-bottom"><span>© <span data-year></span> Carrot IBC</span><span>Hablamos español.</span></div>
 </footer>
 <script src="/js/main.js" defer></script>
 </body>
