@@ -96,3 +96,68 @@
   /* Footer year */
   document.querySelectorAll('[data-year]').forEach((el) => (el.textContent = new Date().getFullYear()));
 })();
+
+/* ===== v3: work filters, case study progress, table of contents, sticky CTA ===== */
+(() => {
+  /* Work index filters */
+  const chips = document.querySelectorAll('[data-filter]');
+  const cards = document.querySelectorAll('.cc');
+  if (cards.length) {
+    const count = document.querySelector('.f-count');
+    const empty = document.querySelector('.f-empty');
+    const apply = (f) => {
+      let n = 0;
+      cards.forEach((c) => {
+        const show = f === 'All' || c.dataset.services.split('|').includes(f);
+        c.hidden = !show; if (show) n++;
+      });
+      document.querySelectorAll('.chip').forEach((ch) => {
+        const on = ch.dataset.filter === f;
+        ch.classList.toggle('is-on', on); ch.setAttribute('aria-pressed', on);
+      });
+      count.textContent = n + (n === 1 ? ' case study' : ' case studies');
+      empty.hidden = n > 0;
+      const url = new URL(location); f === 'All' ? url.searchParams.delete('service') : url.searchParams.set('service', f);
+      history.replaceState(null, '', url);
+    };
+    chips.forEach((ch) => ch.addEventListener('click', () => apply(ch.dataset.filter)));
+    apply(new URL(location).searchParams.get('service') || 'All');
+  }
+
+  /* Case study: reading progress */
+  const bar = document.querySelector('.progress span');
+  const sticky = document.querySelector('.sticky-cta');
+  const mid = document.querySelector('.cs-mid');
+  if (bar) {
+    const onScroll = () => {
+      const h = document.documentElement;
+      const p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight);
+      bar.style.transform = `scaleX(${Math.min(1, p)})`;
+      if (sticky && mid) {
+        const past = h.scrollTop > window.innerHeight * 0.8;
+        const atCta = mid.getBoundingClientRect().top < window.innerHeight;
+        const on = past && !atCta;
+        sticky.classList.toggle('on', on);
+        sticky.setAttribute('aria-hidden', !on);
+        sticky.querySelector('a').tabIndex = on ? 0 : -1;
+      }
+    };
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+  }
+
+  /* Case study: highlight the section you're reading */
+  const links = [...document.querySelectorAll('.toc a')];
+  if (links.length) {
+    const map = new Map(links.map((a) => [a.getAttribute('href').slice(1), a]));
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          links.forEach((a) => a.classList.remove('is-active'));
+          const a = map.get(e.target.id); if (a) a.classList.add('is-active');
+        }
+      });
+    }, { rootMargin: '-30% 0px -60% 0px' });
+    map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
+  }
+})();
