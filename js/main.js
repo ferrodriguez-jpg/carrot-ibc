@@ -161,3 +161,34 @@
     map.forEach((_, id) => { const el = document.getElementById(id); if (el) io.observe(el); });
   }
 })();
+
+/* ===== v4: before/after slider + lightbox ===== */
+(() => {
+  document.querySelectorAll('.compare').forEach((fig) => {
+    const input = fig.querySelector('input');
+    const set = () => fig.style.setProperty('--pos', input.value + '%');
+    input.addEventListener('input', set); set();
+  });
+
+  const lb = document.querySelector('.lightbox');
+  const zooms = [...document.querySelectorAll('.zoom')];
+  if (!lb || !zooms.length) return;
+  const img = lb.querySelector('img');
+  const count = lb.querySelector('.lb-count');
+  let i = 0;
+  const show = (n) => {
+    i = (n + zooms.length) % zooms.length;
+    img.src = zooms[i].dataset.full;
+    img.alt = zooms[i].querySelector('img').alt;
+    count.textContent = `${i + 1} / ${zooms.length}`;
+  };
+  zooms.forEach((z, k) => z.addEventListener('click', () => { show(k); lb.showModal(); }));
+  lb.querySelector('.lb-close').addEventListener('click', () => lb.close());
+  lb.querySelector('.lb-prev').addEventListener('click', () => show(i - 1));
+  lb.querySelector('.lb-next').addEventListener('click', () => show(i + 1));
+  lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
+  lb.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') show(i + 1);
+    if (e.key === 'ArrowLeft') show(i - 1);
+  });
+})();
