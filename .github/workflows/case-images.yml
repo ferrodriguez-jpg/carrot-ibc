@@ -1,0 +1,19 @@
+name: Descargar imagenes de case studies
+on:
+  workflow_dispatch:
+  push:
+    paths: [download-case-images.sh]
+permissions:
+  contents: write
+jobs:
+  images:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq imagemagick >/dev/null || true
+      - run: bash download-case-images.sh
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add assets/img/cases
+          git diff --cached --quiet || (git commit -m "Add case study images from Wix" && git push)
