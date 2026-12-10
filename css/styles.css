@@ -625,3 +625,14 @@ html, body { overflow-x: clip; }
 .offer-card--main .ticks li { border-top-color: rgba(255, 255, 255, .25); }
 .offer-card--main .ticks li::before { background: var(--white); }
 .offer-card--main .btn-light:hover { background: var(--ink); color: var(--white); }
+
+
+/* =========================================================
+   v9 — Process steps as an ordered list: 01 at the top and open first
+   ========================================================= */
+.p-stack { padding-top: 0; display: flex; flex-direction: column; gap: .6rem; }
+.p-card, .p-card[data-pos] { align-self: stretch; width: 100%; grid-area: auto; transform: none !important; z-index: auto; box-shadow: none; transition: background .25s; }
+.p-card:not([data-pos="0"]) { background: rgba(255, 255, 255, .14); color: var(--white); }
+.p-card:not([data-pos="0"]) .p-tab span { color: rgba(255, 255, 255, .75); }
+.p-card:not([data-pos="0"]) .p-tab:hover { background: rgba(255, 255, 255, .08); }
+.p-card:not([data-pos="0"]) .p-body { display: none; }

@@ -80,14 +80,14 @@
   const pstack = document.querySelector('[data-process]');
   if (pstack) {
     const cards = [...pstack.querySelectorAll('.p-card')];
-    let order = cards.map((_, k) => k).reverse(); // last step in front, step 01 on top of the pile
+    let order = cards.map((_, k) => k); // step 01 open first, steps listed top to bottom
     const render = () => cards.forEach((c, k) => {
       const pos = order.indexOf(k);
       c.dataset.pos = pos;
       c.querySelector('.p-tab').setAttribute('aria-expanded', pos === 0);
     });
     cards.forEach((c, k) => c.querySelector('.p-tab').addEventListener('click', () => {
-      order = [k, ...order.filter((x) => x !== k).sort((a, b) => b - a)];
+      order = [k, ...order.filter((x) => x !== k)];
       render();
     }));
     render();
