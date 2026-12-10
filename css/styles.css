@@ -605,3 +605,24 @@ html, body { overflow-x: clip; }
 .hero-v5 .hero-row .hero-sub { max-width: none; }
 .hero-v5 .hero-side p { margin-inline: auto; color: #3e3e3b; }
 .hero-v5 .hero-actions { justify-content: center; }
+
+
+/* =========================================================
+   v8 — Discovery message, option 1 in green, straight ticker
+   ========================================================= */
+.ticker { transform: none; margin: clamp(1rem, 3vw, 2rem) 0 0; }
+.ai-facts { grid-template-columns: repeat(3, 1fr); }
+.discovery { margin-top: clamp(2.5rem, 5vw, 4rem); }
+.discovery-lead { max-width: 52ch; font-size: 1.1rem; color: #3e3e3b; margin-bottom: 0; }
+.discovery-lead strong { color: var(--ink); font-weight: 600; }
+.process-lead { color: rgba(255, 255, 255, .88); max-width: 40ch; margin: 1.5rem 0 0; font-size: 1.05rem; }
+.process-grid { align-items: start; }
+.process-grid .h-xl { max-width: 10ch; }
+/* option 1 is the green card now, option 2 the light one */
+.offer-card--main { background: var(--accent); color: var(--white); }
+.offer-card--main h2 { color: var(--white); }
+.offer-card--main > p:not(.offer-num) { color: rgba(255, 255, 255, .88); }
+.offer-card--main .offer-num { color: rgba(255, 255, 255, .75); }
+.offer-card--main .ticks li { border-top-color: rgba(255, 255, 255, .25); }
+.offer-card--main .ticks li::before { background: var(--white); }
+.offer-card--main .btn-light:hover { background: var(--ink); color: var(--white); }
