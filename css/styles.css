@@ -648,3 +648,24 @@ html, body { overflow-x: clip; }
 .carrot-fig .carrots { margin-top: 0; }
 .carrot-fig figcaption { font-family: var(--display); font-size: clamp(1.25rem, 1.9vw, 1.6rem); font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; color: var(--white); max-width: 24ch; margin-top: 1.2rem; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, .3); }
 .carrot-fig + .process-lead { margin-top: 1rem; }
+
+/* v12 — balanced farm panel: text row, 3 steps, soil strip at the bottom */
+.farm-panel { padding-bottom: 0; overflow: hidden; }
+.farm-top { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(2rem, 5vw, 5rem); align-items: end; }
+.farm-top .h-xl { color: var(--white); margin: 0; max-width: 10ch; }
+.farm-msg { font-family: var(--display); font-size: clamp(1.35rem, 2.1vw, 1.8rem); font-weight: 500; letter-spacing: -0.02em; line-height: 1.2; color: var(--white); margin: 0 0 1rem; max-width: 26ch; }
+.farm-top .process-lead { margin: 0; }
+.steps3 { list-style: none; margin: clamp(2.5rem, 5vw, 3.5rem) 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+.s3 { background: var(--white); color: var(--ink); border-radius: var(--r-md); padding: 1.5rem; display: flex; flex-direction: column; }
+.s3-top { display: flex; justify-content: space-between; align-items: center; margin: 0 0 1.4rem; }
+.s3-top span { font-family: var(--display); font-size: 1.9rem; font-weight: 500; letter-spacing: -0.04em; color: var(--accent); line-height: 1; }
+.s3-top em { font-style: normal; font-size: .8rem; font-weight: 500; padding: .2rem .65rem; border-radius: 999px; background: var(--mist); color: var(--accent-dark); }
+.s3 h3 { font-size: 1.45rem; margin-bottom: .6rem; }
+.s3 p { color: #3e3e3b; font-size: .95rem; }
+.s3 .p-out { margin-top: auto; margin-bottom: 0; padding-top: .8rem; border-top: 1px solid var(--rule); font-weight: 600; color: var(--ink); }
+.farm-ground { margin: clamp(2.5rem, 5vw, 4rem) calc(clamp(1.8rem, 4vw, 3.5rem) * -1) 0; }
+.farm { display: block; width: 100%; height: auto; }
+@media (max-width: 980px) {
+  .farm-top, .steps3 { grid-template-columns: 1fr; }
+  .farm { min-height: 150px; }
+}
