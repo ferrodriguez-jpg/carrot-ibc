@@ -564,3 +564,26 @@ p { margin: 0 0 1em; }
 }
 .sys-3 { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 980px) { .sys-3 { grid-template-columns: 1fr; } }
+
+/* =========================================================
+   v6 — Hero without photos, green rotating word, ticker band
+   ========================================================= */
+html, body { overflow-x: clip; }
+.hero-row > * { grid-area: auto; }
+.green { color: var(--accent); }
+.hero.hero-v5 { display: block; padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+.hero-v5 .hero-pre { margin-bottom: .2rem; }
+.hero-v5 .rot { line-height: .92; padding-bottom: .16em; }
+.hero-v5 .rot-word { color: var(--accent); }
+.hero-v5 .rot-word .dot { color: var(--carrot); }
+.hero-row { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: end; margin-top: clamp(1.5rem, 3vw, 2.5rem); padding-top: 1.5rem; border-top: 1px solid var(--ink); }
+.hero-row .hero-sub { margin: 0; max-width: 14ch; font-size: clamp(1.8rem, 3.4vw, 3rem); }
+.hero-side p { max-width: 40ch; margin-bottom: 1.4rem; }
+.ticker { background: var(--ink); color: var(--white); transform: rotate(-1.6deg); margin: clamp(1rem, 3vw, 2rem) -3vw 0; padding: 1.05rem 0; overflow: hidden; }
+.ticker-track { display: flex; align-items: center; gap: 2rem; width: max-content; animation: scroll 38s linear infinite; }
+.ticker-track span { font-family: var(--display); font-size: clamp(1.3rem, 2.4vw, 2rem); font-weight: 500; letter-spacing: -0.03em; white-space: nowrap; }
+.ticker-track img { width: clamp(26px, 2.6vw, 36px); height: auto; }
+.cl-all { margin-top: 2.5rem; }
+@media (max-width: 980px) {
+  .hero-row { grid-template-columns: 1fr; }
+}
