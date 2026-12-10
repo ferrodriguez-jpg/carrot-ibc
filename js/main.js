@@ -192,3 +192,17 @@
     if (e.key === 'ArrowLeft') show(i - 1);
   });
 })();
+
+/* ===== v5: rotating hero word ===== */
+(() => {
+  const words = [...document.querySelectorAll('.rot-word')];
+  if (words.length < 2) return;
+  let i = 0;
+  setInterval(() => {
+    const prev = words[i];
+    i = (i + 1) % words.length;
+    prev.classList.remove('is-on'); prev.classList.add('is-out');
+    setTimeout(() => prev.classList.remove('is-out'), 600);
+    words[i].classList.add('is-on');
+  }, 2200);
+})();
