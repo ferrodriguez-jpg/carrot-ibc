@@ -193,16 +193,25 @@
   });
 })();
 
-/* ===== v5: rotating hero word ===== */
+/* ===== v5/v7: rotating hero word + progress bar ===== */
 (() => {
   const words = [...document.querySelectorAll('.rot-word')];
   if (words.length < 2) return;
+  const bars = [...document.querySelectorAll('.rot-bar span')];
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let i = 0;
+  const mark = () => bars.forEach((b, k) => {
+    b.classList.remove('run', 'done');
+    if (k < i) b.classList.add('done');
+  });
+  const run = () => { mark(); const b = bars[i]; if (b && !reduce) { void b.offsetWidth; b.classList.add('run'); } else if (b) b.classList.add('done'); };
+  run();
   setInterval(() => {
     const prev = words[i];
     i = (i + 1) % words.length;
     prev.classList.remove('is-on'); prev.classList.add('is-out');
     setTimeout(() => prev.classList.remove('is-out'), 600);
     words[i].classList.add('is-on');
+    run();
   }, 2200);
 })();
