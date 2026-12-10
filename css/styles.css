@@ -579,7 +579,7 @@ html, body { overflow-x: clip; }
 .hero-row { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: end; margin-top: clamp(1.5rem, 3vw, 2.5rem); padding-top: 1.5rem; border-top: 1px solid var(--ink); }
 .hero-row .hero-sub { margin: 0; max-width: 14ch; font-size: clamp(1.8rem, 3.4vw, 3rem); }
 .hero-side p { max-width: 40ch; margin-bottom: 1.4rem; }
-.ticker { background: var(--ink); color: var(--white); transform: rotate(-1.6deg); margin: clamp(1rem, 3vw, 2rem) -3vw 0; padding: 1.05rem 0; overflow: hidden; }
+.ticker { background: var(--ink); color: var(--white); margin: clamp(1rem, 3vw, 2rem) 0 0; padding: 1.05rem 0; overflow: hidden; }
 .ticker-track { display: flex; align-items: center; gap: 2rem; width: max-content; animation: scroll 38s linear infinite; }
 .ticker-track span { font-family: var(--display); font-size: clamp(1.3rem, 2.4vw, 2rem); font-weight: 500; letter-spacing: -0.03em; white-space: nowrap; }
 .ticker-track img { width: clamp(26px, 2.6vw, 36px); height: auto; }
@@ -610,7 +610,6 @@ html, body { overflow-x: clip; }
 /* =========================================================
    v8 — Discovery message, option 1 in green, straight ticker
    ========================================================= */
-.ticker { transform: none; margin: clamp(1rem, 3vw, 2rem) 0 0; }
 .ai-facts { grid-template-columns: repeat(3, 1fr); }
 .discovery { margin-top: clamp(2.5rem, 5vw, 4rem); }
 .discovery-lead { max-width: 52ch; font-size: 1.1rem; color: #3e3e3b; margin-bottom: 0; }
