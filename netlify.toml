@@ -11,3 +11,9 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+# Old Wix newsletter page → Today's Harvest
+[[redirects]]
+  from = "/newsletter"
+  to = "/todaysharvest/"
+  status = 301

@@ -67,3 +67,19 @@ Luego abre http://localhost:8000. Hazlo con un servidor y no con doble clic, por
 - **Textos:** directamente en cada `index.html`.
 - **Colores y tipografía:** en las variables al inicio de `css/styles.css` (`--teal`, `--blue`, `--head`, `--body`).
 - **Página nueva:** copia una carpeta existente (por ejemplo `work/disuco/`), renómbrala y cambia el contenido. Agrega la URL a `sitemap.xml`.
+
+## Blog: Today's Harvest
+
+Cada edición del newsletter es un archivo Markdown en `content/blog/`. Las páginas se generan solas:
+
+- `/todaysharvest/` → índice del blog con formulario de suscripción (Netlify Forms, formulario `newsletter`)
+- `/post/<slug>/` → cada artículo, con las **mismas URLs que en Wix**
+- `/newsletter` redirige a `/todaysharvest/`
+
+**Publicar una edición nueva:**
+
+1. Copia cualquier archivo de `content/blog/`, cámbiale el nombre (ese nombre será la URL) y edita el bloque de arriba (`title`, `author`, `date`, `description`, `cover`) y el texto.
+2. Las imágenes pueden ser links (por ejemplo de Wix o Google Drive) o archivos dentro de `assets/img/blog/`.
+3. Haz commit y push. La acción de GitHub **Build Today's Harvest blog** descarga las imágenes al repo, genera las páginas, actualiza `sitemap.xml` y hace commit sola.
+
+Para generarlo en tu computadora: `python3 tools/blog.py build` (o `python3 tools/blog.py fetch-images` para además descargar las imágenes).

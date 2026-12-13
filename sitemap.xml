@@ -2,6 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.carrotibc.com/</loc></url>
   <url><loc>https://www.carrotibc.com/work</loc></url>
+  <url><loc>https://www.carrotibc.com/marketing-team</loc></url>
   <url><loc>https://www.carrotibc.com/marketingbuiltforb2bbusinesses</loc></url>
   <url><loc>https://www.carrotibc.com/work/beaconlogistics</loc></url>
   <url><loc>https://www.carrotibc.com/work/lyrbausa</loc></url>
@@ -9,4 +10,26 @@
   <url><loc>https://www.carrotibc.com/work/conekta</loc></url>
   <url><loc>https://www.carrotibc.com/work/aduanapp</loc></url>
   <url><loc>https://www.carrotibc.com/ai-training</loc></url>
+  <!-- blog:start -->
+  <url><loc>https://www.carrotibc.com/todaysharvest</loc></url>
+  <url><loc>https://www.carrotibc.com/post/mental-availability-vs-physical-availability</loc><lastmod>2026-12-03</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/why-educational-content-is-one-of-the-most-powerful-marketing-strategies</loc><lastmod>2026-11-05</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/why-every-growth-strategy-starts-with-gtm</loc><lastmod>2026-10-15</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/what-is-a-brand-platform</loc><lastmod>2026-09-17</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/the-truth-about-seo-geo-and-organic-traffic</loc><lastmod>2026-08-27</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/the-metrics-that-matter-in-b2b-marketing</loc><lastmod>2026-07-30</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/your-growth-engine-is-only-as-strong-as-your-brand</loc><lastmod>2026-07-09</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/geo-is-changing-the-way-websites-earn-traffic</loc><lastmod>2026-06-11</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/more-leads-doesn-t-always-mean-better-marketing</loc><lastmod>2026-05-21</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/the-80-20-rule-of-marketing</loc><lastmod>2026-04-23</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/demand-generation-vs-lead-generation</loc><lastmod>2026-04-02</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/marketing-is-a-leadership-function</loc><lastmod>2026-03-05</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/brand-is-the-system-behind-growth</loc><lastmod>2026-02-12</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/your-buyers-already-chose-did-marketing-help</loc><lastmod>2026-01-15</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/how-brands-are-using-ai-to-reinvent-holiday-advertising</loc><lastmod>2025-12-19</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/marketing-budget-planning-benchmarks-budget-rules-and-smart-spending</loc><lastmod>2025-12-04</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/the-power-of-a-consistent-brand-message</loc><lastmod>2025-11-12</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/turn-every-customer-into-a-growth-engine</loc><lastmod>2025-10-22</lastmod></url>
+  <url><loc>https://www.carrotibc.com/post/partnerships-that-build-more-than-reach</loc><lastmod>2025-10-08</lastmod></url>
+  <!-- blog:end -->
 </urlset>
