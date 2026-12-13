@@ -6,7 +6,7 @@ description: Learn why mental availability drives B2B growth, how memorable bran
 cover: assets/img/blog/mental-availability-vs-physical-availability/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/291aaa_ea5ec82d41924de2a0fd748e405429f9~mv2.png)
+![](assets/img/blog/mental-availability-vs-physical-availability/01.jpg)
 
 One of the most influential ideas in modern marketing comes from marketing scientist Byron Sharp in his book How Brands Grow.
 
@@ -40,7 +40,7 @@ You need to send an important package overnight. There are several shipping comp
 
 Years of consistent branding and positioning around speed and reliability helped earn that mental space.
 
-![](https://static.wixstatic.com/media/291aaa_f9ad71fa3afc40a2914da14159194d92~mv2.png)
+![](assets/img/blog/mental-availability-vs-physical-availability/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

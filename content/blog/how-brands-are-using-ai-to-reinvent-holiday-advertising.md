@@ -6,7 +6,7 @@ description: Discover how brands are leveraging AI to transform holiday advertis
 cover: assets/img/blog/how-brands-are-using-ai-to-reinvent-holiday-advertising/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/291aaa_1310e43f0d63451c9d358a9334225deb~mv2.png)
+![](assets/img/blog/how-brands-are-using-ai-to-reinvent-holiday-advertising/01.jpg)
 
 🎄 3 AI-powered holiday ads everyone is talking about
 
@@ -20,7 +20,7 @@ While opinions are still divided, many believe AI will play an increasingly cent
 
 This fully AI-generated Christmas commercial from McDonald’s Netherlands focuses on seasonal stress rather than the usual holiday warmth. The tension is resolved, predictably but effectively, with a McDonald’s meal. The storytelling is straightforward, but the visual execution is strong and consistent throughout.
 
-![](https://static.wixstatic.com/media/291aaa_d322320711b4441ab63bfa935c4ee7ae~mv2.webp)
+![](assets/img/blog/how-brands-are-using-ai-to-reinvent-holiday-advertising/02.jpg)
 
 Watch here: [https://www.youtube.com/watch?v=tC1lM8-zNPo](https://www.youtube.com/watch?v=tC1lM8-zNPo)
 
@@ -28,7 +28,7 @@ Watch here: [https://www.youtube.com/watch?v=tC1lM8-zNPo](https://www.youtube.co
 
 Coca-Cola’s iconic Christmas campaign returns this year in a version that is entirely AI-generated. (In my opinion) Compared to McDonald’s, this spot delivers a more refined aesthetic and stronger production quality. It also improves on Coca-Cola’s AI effort from last year, with charming animal scenes and a concise, well-paced story.
 
-![](https://static.wixstatic.com/media/291aaa_81e05619b1704e58837c8f16fc2f0740~mv2.webp)
+![](assets/img/blog/how-brands-are-using-ai-to-reinvent-holiday-advertising/03.jpg)
 
 Watch here: [https://www.youtube.com/watch?v=Yy6fByUmPuE](https://www.youtube.com/watch?v=Yy6fByUmPuE)
 
@@ -36,7 +36,7 @@ Watch here: [https://www.youtube.com/watch?v=Yy6fByUmPuE](https://www.youtube.co
 
 Not a holiday ad, but worth including. This spot uses AI to poke fun at companies that rely on AI too heavily, which is ironic because the ad itself is AI-generated. It follows a fictional legacy razor company whose executives spiral into increasingly absurd cost-cutting ideas, ending with the suggestion to replace employees with AI. The exaggerated visuals reinforce the joke while staying true to Dollar Shave Club’s irreverent brand voice.
 
-![](https://static.wixstatic.com/media/291aaa_2087e8cff17e4756b617756a6895085e~mv2.webp)
+![](assets/img/blog/how-brands-are-using-ai-to-reinvent-holiday-advertising/04.jpg)
 
 Watch here: [https://www.youtube.com/watch?v=Nx4_huWjdaY](https://www.youtube.com/watch?v=Nx4_huWjdaY)
 

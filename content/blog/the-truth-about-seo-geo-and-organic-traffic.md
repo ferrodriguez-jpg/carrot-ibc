@@ -6,7 +6,7 @@ description: Is organic traffic really dying? Explore the impact of AI search, G
 cover: assets/img/blog/the-truth-about-seo-geo-and-organic-traffic/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/11062b_5e21fbe731aa4577a69ee6df81d02a05~mv2.jpg)
+![](assets/img/blog/the-truth-about-seo-geo-and-organic-traffic/01.jpg)
 
 SEO, GEO, AI search… How many times have you heard those terms this year?
 

@@ -6,7 +6,7 @@ description: Leads and MQLs only tell part of the story. Learn why qualified pip
 cover: assets/img/blog/more-leads-doesn-t-always-mean-better-marketing/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/11062b_1e939cb272f644c6944fe7f5dd5386d0~mv2.jpeg)
+![](assets/img/blog/more-leads-doesn-t-always-mean-better-marketing/01.jpg)
 
 💡 A better way to tell if your campaigns are working
 
@@ -44,7 +44,7 @@ Instead of reviewing campaigns only through top-of-funnel metrics, track how eac
 
 This makes it easier to see which campaigns are simply driving volume and which ones are actually helping revenue move faster. When a campaign improves later-stage conversion (or shortens time to close) it’s contributing directly to healthier pipeline.
 
-![](https://static.wixstatic.com/media/291aaa_7ff5584b88174c64b44f04bac9d3e731~mv2.webp)
+![](assets/img/blog/more-leads-doesn-t-always-mean-better-marketing/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

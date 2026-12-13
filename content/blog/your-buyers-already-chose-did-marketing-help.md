@@ -6,7 +6,7 @@ description: Today's Harvest explores why B2B buyers make key decisions before s
 cover: assets/img/blog/your-buyers-already-chose-did-marketing-help/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/291aaa_fb032172e9964464adf47b21161471bb~mv2.jpg)
+![](assets/img/blog/your-buyers-already-chose-did-marketing-help/01.jpg)
 
 🌱 Why most B2B buyers show up already decided
 

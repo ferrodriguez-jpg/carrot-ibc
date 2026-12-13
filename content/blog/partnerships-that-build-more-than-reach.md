@@ -6,7 +6,7 @@ description: Discover how strategic partnerships can boost your reach and credib
 cover: assets/img/blog/partnerships-that-build-more-than-reach/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/291aaa_fe7f36bf7a804ff1b9e7d40755e89a6e~mv2.png)
+![](assets/img/blog/partnerships-that-build-more-than-reach/01.jpg)
 
 ## How to Borrow Trust
 
@@ -42,7 +42,7 @@ Here’s how to make this reach work strategically:
 
 When LEGO partnered with IKEA to create the BYGGLEK storage collection, they merged two trusted brands in home organization and play. IKEA offered functionality and household trust; LEGO brought creativity and nostalgia. Together, they sold a story of playful homes.
 
-![](https://static.wixstatic.com/media/291aaa_8655fbee436e4b5192c9db1895309464~mv2.webp)
+![](assets/img/blog/partnerships-that-build-more-than-reach/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

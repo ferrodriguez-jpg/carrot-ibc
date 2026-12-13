@@ -6,7 +6,7 @@ description: Discover how the 80/20 marketing rule can help you identify high-im
 cover: assets/img/blog/the-80-20-rule-of-marketing/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/291aaa_7bb64138025b4e639e7495077f5144e5~mv2.png)
+![](assets/img/blog/the-80-20-rule-of-marketing/01.jpg)
 
 ❇️ The marketing insight that can save you time and budget
 
@@ -44,7 +44,7 @@ As the book explains: “Most growth will come from light and non-buyers of the 
 
 ⭐ In practice, this means the biggest opportunity isn’t just serving your most loyal customers — it’s making your brand easy to notice and choose, even for people who only buy occasionally.
 
-![](https://static.wixstatic.com/media/291aaa_9d692395ca404afa95e031d1ae4e75e8~mv2.webp)
+![](assets/img/blog/the-80-20-rule-of-marketing/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

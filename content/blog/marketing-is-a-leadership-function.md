@@ -6,7 +6,7 @@ description: Discover how marketing creates greater business impact when it beco
 cover: assets/img/blog/marketing-is-a-leadership-function/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/11062b_e41e4a60e758402ca1d3b15c9ecc7017~mv2.jpeg)
+![](assets/img/blog/marketing-is-a-leadership-function/01.jpg)
 
 ⭐ What happens when Marketing joins the strategy table
 
@@ -52,7 +52,7 @@ In industrial distribution, Fastenal didn’t grow just by opening more branches
 
 That shift meant real operational and pricing changes, influenced by how customers actually buy and where supply issues happen. It led to better retention and higher long-term customer value.
 
-![](https://static.wixstatic.com/media/291aaa_8a179c5b8da34a758b26039a71be7955~mv2.webp)
+![](assets/img/blog/marketing-is-a-leadership-function/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

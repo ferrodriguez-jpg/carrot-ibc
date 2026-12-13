@@ -6,7 +6,7 @@ description: Learn how a strong brand platform makes your business more memorabl
 cover: assets/img/blog/the-power-of-a-consistent-brand-message/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/291aaa_81065e98ab9e44759a2e8a5493d57ebd~mv2.png)
+![](assets/img/blog/the-power-of-a-consistent-brand-message/01.jpg)
 
 Something steady for the cold weeks ahead ❄️
 
@@ -42,7 +42,7 @@ Slack: “Where Work Happens”
 
 In 2017, this tagline lifted the brand even higher. A global campaign centered entirely on it reinforced one clear message: Slack is the place where work truly comes together.
 
-![](https://static.wixstatic.com/media/291aaa_58cbc842dd5644c89189800c84ecede6~mv2.webp)
+![](assets/img/blog/the-power-of-a-consistent-brand-message/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

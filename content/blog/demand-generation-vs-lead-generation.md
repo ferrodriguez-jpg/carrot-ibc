@@ -6,7 +6,7 @@ description: Demand generation builds interest. Lead generation captures it. Lea
 cover: assets/img/blog/demand-generation-vs-lead-generation/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/11062b_0d13ca65e55f4cbdb67e7c0ceea2ad87~mv2.jpg)
+![](assets/img/blog/demand-generation-vs-lead-generation/01.jpg)
 
 👀 More leads, less results? Here’s why
 
@@ -52,7 +52,7 @@ Would your audience describe your brand as helpful or salesy? That difference is
 
 Google Cloud’s demand generation focuses on large-scale education through its Google Cloud Tech YouTube channel and events like Google Cloud Next, where it highlights AI advancements to build authority before any sales conversation. Its lead generation, on the other hand, relies on professional certifications like Cloud Architect and event registrations, where users share detailed information in exchange for technical validation or exclusive access.
 
-![](https://static.wixstatic.com/media/291aaa_b6289bdd352640978ab6efa7f64d3c72~mv2.webp)
+![](assets/img/blog/demand-generation-vs-lead-generation/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

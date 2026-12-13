@@ -6,7 +6,7 @@ description: Growth becomes easier when your brand leads. Discover how one clear
 cover: assets/img/blog/brand-is-the-system-behind-growth/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/291aaa_dede277a28694351bbd353dd7392ec2e~mv2.jpg)
+![](assets/img/blog/brand-is-the-system-behind-growth/01.jpg)
 
 ‼️ The one brand principle that simplifies growth
 
@@ -54,7 +54,7 @@ IRL Example: Apple’s iPod
 
 The SMP is not the same as a tagline, but in this case it’s both. While other MP3 players focused on specs like memory, price, and compatibility, the iPod cut through with a single promise.
 
-![](https://static.wixstatic.com/media/291aaa_1634b41ad9a747eab2e95ffb6880afed~mv2.webp)
+![](assets/img/blog/brand-is-the-system-behind-growth/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

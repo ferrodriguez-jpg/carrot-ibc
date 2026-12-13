@@ -6,7 +6,7 @@ description: Discover why every Growth Strategy starts with GTM. Learn how to co
 cover: assets/img/blog/why-every-growth-strategy-starts-with-gtm/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/291aaa_10e948a4d91048b78f88b8e1e71ab6e9~mv2.png)
+![](assets/img/blog/why-every-growth-strategy-starts-with-gtm/01.jpg)
 
 ## 🎯 Your Go-to-Market Strategy in 3 Minutes
 
@@ -52,7 +52,7 @@ Instead of trying to outspend competitors on ads, Zoom took an enterprise-first 
 
 It offered a free plan, made meetings incredibly easy to join, and turned every invite link into an opportunity for someone new to experience the product. As happy users invited coworkers and clients, word of mouth became one of Zoom's biggest growth drivers.
 
-![](https://static.wixstatic.com/media/291aaa_ad816e9daae342399f279f7b245e366b~mv2.jpg)
+![](assets/img/blog/why-every-growth-strategy-starts-with-gtm/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

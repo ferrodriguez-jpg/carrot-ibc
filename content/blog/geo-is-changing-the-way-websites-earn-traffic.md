@@ -6,7 +6,7 @@ description: Organic traffic is harder to earn in the AI era. Learn the four web
 cover: assets/img/blog/geo-is-changing-the-way-websites-earn-traffic/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/959982b4a2634f528fd8a290bbaeb5d5.jpg)
+![](assets/img/blog/geo-is-changing-the-way-websites-earn-traffic/01.jpg)
 
 ‼️ Most websites fail here
 
@@ -64,7 +64,7 @@ You can’t convert what never loads. 53% of users leave if a site takes over 3 
 
 Wondering about your brand’s speed performance? Use this free tool to see the most important factors related to your site’s performance: [https://pagespeed.web.dev/](https://pagespeed.web.dev/)
 
-![](https://static.wixstatic.com/media/291aaa_db0145b4d67540b78a933de4a8ee246c~mv2.webp)
+![](assets/img/blog/geo-is-changing-the-way-websites-earn-traffic/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

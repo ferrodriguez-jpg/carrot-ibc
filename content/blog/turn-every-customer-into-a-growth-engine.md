@@ -6,7 +6,7 @@ description: Unlock the potential of every customer to fuel growth. Discover how
 cover: assets/img/blog/turn-every-customer-into-a-growth-engine/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/291aaa_2b0c27c95fe84c1a91fb7f09e816007c~mv2.png)
+![](assets/img/blog/turn-every-customer-into-a-growth-engine/01.jpg)
 
 I visited one of my favorite coffee shops yesterday after not going there for a while, and had the worst service: slow, confusing, and a burnt coffee.
 
@@ -44,7 +44,7 @@ What makes it different:
 
 💡What could your business look like if growth built on itself, without starting over every time?
 
-![](https://static.wixstatic.com/media/291aaa_11d7172f48bb4b5ea6ac94846d105029~mv2.webp)
+![](assets/img/blog/turn-every-customer-into-a-growth-engine/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

@@ -6,7 +6,7 @@ description: Learn which B2B marketing metrics drive real business growth. Focus
 cover: assets/img/blog/the-metrics-that-matter-in-b2b-marketing/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/nsplsh_e35cce42cd814d9a8c6d6f20cd86c23f~mv2.jpg)
+![](assets/img/blog/the-metrics-that-matter-in-b2b-marketing/01.jpg)
 
 ### Most B2B marketing teams have access to more data than ever before. The challenge is knowing which numbers actually matter.
 
@@ -48,7 +48,7 @@ They began using a tool that records and analyzes sales calls, allowing them to 
 
 The outcome: reps handled 60% more accounts without adding headcount, and the team increased revenue by 6% in a single quarter.
 
-![](https://static.wixstatic.com/media/291aaa_ae7a6b3449e14ca9b2831e408b5ce501~mv2.jpg)
+![](assets/img/blog/the-metrics-that-matter-in-b2b-marketing/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

@@ -6,7 +6,7 @@ description: Use proven marketing budget benchmarks and the 70/20/10 rule to all
 cover: assets/img/blog/marketing-budget-planning-benchmarks-budget-rules-and-smart-spending/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/291aaa_f390c78e25b243608ad30e5562064bc4~mv2.png)
+![](assets/img/blog/marketing-budget-planning-benchmarks-budget-rules-and-smart-spending/01.jpg)
 
 How much should your business really spend on marketing? 🤔
 
@@ -52,7 +52,7 @@ A practical way to divide your marketing spend is the 70/20/10 model.
 
 10% is reserved for testing new ideas without risking the whole budget.
 
-![](https://static.wixstatic.com/media/291aaa_9bcaf90e21f84b93833139e6535d1647~mv2.webp)
+![](assets/img/blog/marketing-budget-planning-benchmarks-budget-rules-and-smart-spending/02.jpg)
 
 Source: Mark McDowell
 

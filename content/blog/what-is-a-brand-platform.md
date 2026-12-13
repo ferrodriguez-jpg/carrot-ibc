@@ -6,7 +6,7 @@ description: Learn what a brand platform is, why it matters, and how it creates 
 cover: assets/img/blog/what-is-a-brand-platform/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/11062b_d4eca5ddb52a49fe9226079e516e34ec~mv2.jpg)
+![](assets/img/blog/what-is-a-brand-platform/01.jpg)
 
 A few years ago, it felt like brands could rely on a handful of marketing channels.
 
@@ -52,7 +52,7 @@ One of the clearest examples of its brand platform is how it designs its product
 
 The marketing may get the attention but the real consistency comes from how the company applies its brand platform across the entire customer experience.
 
-![](https://static.wixstatic.com/media/291aaa_28ccf6841f8e41b99ef9d8e301a8c76a~mv2.webp)
+![](assets/img/blog/what-is-a-brand-platform/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 

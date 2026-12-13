@@ -6,7 +6,7 @@ description: Growth isn't just about more marketing. See how a strong brand crea
 cover: assets/img/blog/your-growth-engine-is-only-as-strong-as-your-brand/cover.jpg
 ---
 
-![](https://static.wixstatic.com/media/11062b_df27641dba514fd8bb8e587b5f414fc0~mv2.jpg)
+![](assets/img/blog/your-growth-engine-is-only-as-strong-as-your-brand/01.jpg)
 
 🧩 The missing piece behind sustainable growth
 
@@ -50,7 +50,7 @@ Billboard, athlete partnership, YouTube ad, or social post, the message feels th
 
 That consistency makes their campaigns easier to remember, even when the product or audience changes.
 
-![](https://static.wixstatic.com/media/291aaa_aafa8ea0573b4fa5935f9081db9d2a32~mv2.webp)
+![](assets/img/blog/your-growth-engine-is-only-as-strong-as-your-brand/02.jpg)
 
 ## 🌐 Digital & Social Snapshot
 
